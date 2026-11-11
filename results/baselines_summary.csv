@@ -1,0 +1,27 @@
+,,,precision,precision,recall,recall,f1,f1,fpr,fpr
+,,,mean,std,mean,std,mean,std,mean,std
+features,model,setting,,,,,,,,
+"main (6 features, no protocol)",LogReg,Ahuja -> InSDN,0.088,0.0,0.0,0.0,0.0,0.0,0.001,0.0
+"main (6 features, no protocol)",LogReg,InSDN -> Ahuja,0.435,0.0,0.997,0.0,0.606,0.0,0.66,0.0
+"main (6 features, no protocol)",LogReg,within Ahuja,0.589,0.005,0.857,0.007,0.698,0.003,0.304,0.007
+"main (6 features, no protocol)",LogReg,within InSDN,0.703,0.007,0.312,0.003,0.432,0.003,0.092,0.003
+"main (6 features, no protocol)",RandomForest,Ahuja -> InSDN,0.43,0.06,0.357,0.04,0.386,0.019,0.348,0.135
+"main (6 features, no protocol)",RandomForest,InSDN -> Ahuja,0.68,0.076,0.022,0.017,0.041,0.031,0.005,0.004
+"main (6 features, no protocol)",RandomForest,within Ahuja,0.951,0.005,0.973,0.005,0.962,0.002,0.025,0.003
+"main (6 features, no protocol)",RandomForest,within InSDN,0.972,0.001,0.971,0.001,0.972,0.001,0.019,0.001
+"main (6 features, no protocol)",XGBoost,Ahuja -> InSDN,0.441,0.0,0.688,0.0,0.538,0.0,0.61,0.0
+"main (6 features, no protocol)",XGBoost,InSDN -> Ahuja,0.557,0.0,0.125,0.0,0.205,0.0,0.051,0.0
+"main (6 features, no protocol)",XGBoost,within Ahuja,0.915,0.005,0.966,0.003,0.94,0.004,0.046,0.003
+"main (6 features, no protocol)",XGBoost,within InSDN,0.972,0.002,0.984,0.001,0.978,0.001,0.02,0.001
+with protocol (7 features),LogReg,Ahuja -> InSDN,0.094,0.0,0.003,0.0,0.005,0.0,0.018,0.0
+with protocol (7 features),LogReg,InSDN -> Ahuja,0.011,0.0,0.002,0.0,0.004,0.0,0.101,0.0
+with protocol (7 features),LogReg,within Ahuja,0.605,0.003,0.83,0.01,0.7,0.004,0.276,0.006
+with protocol (7 features),LogReg,within InSDN,0.732,0.001,0.92,0.002,0.815,0.001,0.237,0.001
+with protocol (7 features),RandomForest,Ahuja -> InSDN,0.38,0.015,0.671,0.052,0.485,0.025,0.769,0.032
+with protocol (7 features),RandomForest,InSDN -> Ahuja,0.659,0.073,0.046,0.029,0.084,0.051,0.013,0.01
+with protocol (7 features),RandomForest,within Ahuja,0.951,0.006,0.973,0.004,0.962,0.002,0.026,0.003
+with protocol (7 features),RandomForest,within InSDN,0.975,0.001,0.977,0.001,0.976,0.001,0.017,0.001
+with protocol (7 features),XGBoost,Ahuja -> InSDN,0.421,0.0,0.867,0.0,0.567,0.0,0.841,0.0
+with protocol (7 features),XGBoost,InSDN -> Ahuja,0.56,0.0,0.125,0.0,0.205,0.0,0.05,0.0
+with protocol (7 features),XGBoost,within Ahuja,0.911,0.006,0.965,0.005,0.937,0.005,0.048,0.004
+with protocol (7 features),XGBoost,within InSDN,0.974,0.001,0.988,0.001,0.981,0.001,0.018,0.001

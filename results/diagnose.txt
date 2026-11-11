@@ -1,0 +1,65 @@
+======================================================================
+InSDN rows: 243982
+
+protocol by label (0 = benign, 1 = attack):
+label         0       1
+protocol               
+0           389  121439
+6         34115   54055
+17        33920      64
+
+share of rows with zero bytes, by label:
+label
+0    0.132
+1    0.801
+
+protocol by original InSDN class:
+attack_type    DDoS    DoS  Normal
+protocol                          
+0            121439      0     389
+6               500  53555   34115
+17                3     61   33920
+
+share of rows with zero bytes, by original class:
+attack_type
+DDoS      0.996
+DoS       0.357
+Normal    0.132
+
+rows whose exact feature values appear with both labels: 3576
+
+quantiles (5%, 50%, 95%) per label:
+            duration_s  packets     bytes  bytes_per_pkt    pkts_per_s
+label                                                                 
+0     0.05    0.000170      2.0      0.00       0.000000  3.111118e-01
+      0.50    0.004799      4.0    667.00     147.750000  7.920792e+02
+      0.95  115.447420     64.0  49515.55    1237.302326  1.250000e+04
+1     0.05    0.000001      2.0      0.00       0.000000  4.200672e+01
+      0.50    0.000019      2.0      0.00       0.000000  1.052632e+05
+      0.95    0.225224      8.0   2271.00     280.750000  2.000000e+06
+======================================================================
+Ahuja rows: 104345
+
+protocol by label (0 = benign, 1 = attack):
+label         0      1
+protocol              
+1         31902   9419
+6         15570  13866
+17        16089  17499
+
+share of rows with zero bytes, by label:
+label
+0    0.000
+1    0.001
+
+rows whose exact feature values appear with both labels: 0
+
+quantiles (5%, 50%, 95%) per label:
+            duration_s   packets        bytes  bytes_per_pkt  pkts_per_s
+label                                                                   
+0     0.05     40.6550      90.0       8820.0      58.000000    0.964567
+      0.50    249.9080     999.0     120932.0      98.000000    1.119684
+      0.95    941.6710  124551.0  126075820.0    1104.393281  456.350092
+1     0.05     17.2690    5662.0    1012824.0      54.000000  161.224657
+      0.50    260.0600   80605.5   37454690.0    1042.000000  303.666470
+      0.95    650.1281  134981.0  135638360.0    1066.000000  576.266161

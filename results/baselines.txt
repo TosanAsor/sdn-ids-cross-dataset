@@ -1,0 +1,38 @@
+
+=== feature set: main (6 features, no protocol)
+   data/processed/insdn_shared.csv: 101096 unique rows, 2714 contradictory rows removed
+   data/processed/ahuja_shared.csv: 20753 unique rows, 0 contradictory rows removed
+   done
+
+=== feature set: with protocol (7 features)
+   data/processed/insdn_shared.csv: 101160 unique rows, 1626 contradictory rows removed
+   data/processed/ahuja_shared.csv: 20753 unique rows, 0 contradictory rows removed
+   done
+
+                                                            precision        recall            f1           fpr       
+                                                                mean    std   mean    std   mean    std   mean    std
+features                       model        setting                                                                  
+main (6 features, no protocol) LogReg       Ahuja -> InSDN     0.088  0.000  0.000  0.000  0.000  0.000  0.001  0.000
+                                            InSDN -> Ahuja     0.435  0.000  0.997  0.000  0.606  0.000  0.660  0.000
+                                            within Ahuja       0.589  0.005  0.857  0.007  0.698  0.003  0.304  0.007
+                                            within InSDN       0.703  0.007  0.312  0.003  0.432  0.003  0.092  0.003
+                               RandomForest Ahuja -> InSDN     0.430  0.060  0.357  0.040  0.386  0.019  0.348  0.135
+                                            InSDN -> Ahuja     0.680  0.076  0.022  0.017  0.041  0.031  0.005  0.004
+                                            within Ahuja       0.951  0.005  0.973  0.005  0.962  0.002  0.025  0.003
+                                            within InSDN       0.972  0.001  0.971  0.001  0.972  0.001  0.019  0.001
+                               XGBoost      Ahuja -> InSDN     0.441  0.000  0.688  0.000  0.538  0.000  0.610  0.000
+                                            InSDN -> Ahuja     0.557  0.000  0.125  0.000  0.205  0.000  0.051  0.000
+                                            within Ahuja       0.915  0.005  0.966  0.003  0.940  0.004  0.046  0.003
+                                            within InSDN       0.972  0.002  0.984  0.001  0.978  0.001  0.020  0.001
+with protocol (7 features)     LogReg       Ahuja -> InSDN     0.094  0.000  0.003  0.000  0.005  0.000  0.018  0.000
+                                            InSDN -> Ahuja     0.011  0.000  0.002  0.000  0.004  0.000  0.101  0.000
+                                            within Ahuja       0.605  0.003  0.830  0.010  0.700  0.004  0.276  0.006
+                                            within InSDN       0.732  0.001  0.920  0.002  0.815  0.001  0.237  0.001
+                               RandomForest Ahuja -> InSDN     0.380  0.015  0.671  0.052  0.485  0.025  0.769  0.032
+                                            InSDN -> Ahuja     0.659  0.073  0.046  0.029  0.084  0.051  0.013  0.010
+                                            within Ahuja       0.951  0.006  0.973  0.004  0.962  0.002  0.026  0.003
+                                            within InSDN       0.975  0.001  0.977  0.001  0.976  0.001  0.017  0.001
+                               XGBoost      Ahuja -> InSDN     0.421  0.000  0.867  0.000  0.567  0.000  0.841  0.000
+                                            InSDN -> Ahuja     0.560  0.000  0.125  0.000  0.205  0.000  0.050  0.000
+                                            within Ahuja       0.911  0.006  0.965  0.005  0.937  0.005  0.048  0.004
+                                            within InSDN       0.974  0.001  0.988  0.001  0.981  0.001  0.018  0.001

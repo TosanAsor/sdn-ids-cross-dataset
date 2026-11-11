@@ -1,0 +1,96 @@
+InSDN labels before filtering:
+Label
+DDoS          121942
+Probe          98129
+Normal         68424
+DoS            53616
+BFA             1405
+Web-Attack       192
+BOTNET           164
+U2R               17
+
+--- InSDN (Normal, DoS, DDoS) ---
+missing values in used columns:
+duration_s       0
+packets          0
+bytes            0
+protocol         0
+pkts_per_s       0
+bytes_per_s      0
+bytes_per_pkt    0
+label            0
+rows dropped for missing values: 0
+rows: 243982
+class counts (0 = benign, 1 = attack):
+label
+0     68424
+1    175558
+unique rows on shared features + label: 101160
+unique rows per class:
+label
+0    59205
+1    41955
+protocol values: [0, 6, 17]
+median per class:
+label                     0              1
+duration_s         0.004799       0.000019
+packets            4.000000       2.000000
+bytes            667.000000       0.000000
+protocol           6.000000       0.000000
+pkts_per_s       792.079208  105263.157895
+bytes_per_s    74517.584063       0.000000
+bytes_per_pkt    147.750000       0.000000
+max per feature:
+duration_s       1.200000e+02
+packets          9.107490e+05
+bytes            1.070008e+08
+protocol         1.700000e+01
+pkts_per_s       3.000000e+06
+bytes_per_s      8.634274e+07
+bytes_per_pkt    1.605975e+04
+
+Ahuja missing values per column (all columns):
+rx_kbps     506
+tot_kbps    506
+
+--- Ahuja ---
+missing values in used columns:
+duration_s       0
+packets          0
+bytes            0
+protocol         0
+pkts_per_s       0
+bytes_per_s      0
+bytes_per_pkt    0
+label            0
+rows dropped for missing values: 0
+rows: 104345
+class counts (0 = benign, 1 = attack):
+label
+0    63561
+1    40784
+unique rows on shared features + label: 20753
+unique rows per class:
+label
+0    13749
+1     7004
+protocol values: [1, 6, 17]
+median per class:
+label                      0             1
+duration_s        249.908000  2.600600e+02
+packets           999.000000  8.060550e+04
+bytes          120932.000000  3.745469e+07
+protocol            1.000000  6.000000e+00
+pkts_per_s          1.119684  3.036665e+02
+bytes_per_s       109.729040  2.930877e+05
+bytes_per_pkt      98.000000  1.042000e+03
+max per feature:
+duration_s       1.881469e+03
+packets          2.600060e+05
+bytes            1.471280e+08
+protocol         1.700000e+01
+pkts_per_s       2.296000e+09
+bytes_per_s      1.331680e+11
+bytes_per_pkt    1.256788e+03
+
+saved to data/processed

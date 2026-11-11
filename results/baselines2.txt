@@ -1,0 +1,19 @@
+Trivial baselines (always predict attack):
+  InSDN: rows=98382, share of attacks=0.412, always-attack F1=0.584, AUC=0.5, MCC=0
+  Ahuja: rows=20753, share of attacks=0.337, always-attack F1=0.505, AUC=0.5, MCC=0
+
+mean (std) over 5 seeds, 6 shared features, no protocol:
+
+       setting        model            f1           auc            mcc        recall           fpr
+Ahuja -> InSDN       LogReg 0.001 (0.000) 0.429 (0.002) -0.018 (0.001) 0.000 (0.000) 0.001 (0.000)
+Ahuja -> InSDN RandomForest 0.405 (0.024) 0.483 (0.055) -0.012 (0.142) 0.409 (0.084) 0.424 (0.215)
+Ahuja -> InSDN      XGBoost 0.467 (0.075) 0.514 (0.069) -0.050 (0.090) 0.593 (0.139) 0.643 (0.069)
+InSDN -> Ahuja       LogReg 0.616 (0.013) 0.822 (0.000)  0.402 (0.026) 0.997 (0.000) 0.631 (0.036)
+InSDN -> Ahuja RandomForest 0.080 (0.057) 0.603 (0.052)  0.102 (0.033) 0.044 (0.033) 0.011 (0.011)
+InSDN -> Ahuja      XGBoost 0.294 (0.151) 0.547 (0.010)  0.204 (0.108) 0.210 (0.150) 0.065 (0.032)
+  within Ahuja       LogReg 0.698 (0.003) 0.807 (0.005)  0.523 (0.005) 0.857 (0.007) 0.304 (0.007)
+  within Ahuja RandomForest 0.962 (0.002) 0.996 (0.000)  0.942 (0.003) 0.974 (0.005) 0.026 (0.003)
+  within Ahuja      XGBoost 0.940 (0.004) 0.993 (0.001)  0.908 (0.005) 0.966 (0.003) 0.046 (0.003)
+  within InSDN       LogReg 0.432 (0.003) 0.604 (0.003)  0.280 (0.005) 0.312 (0.003) 0.092 (0.003)
+  within InSDN RandomForest 0.972 (0.001) 0.995 (0.000)  0.952 (0.001) 0.971 (0.001) 0.020 (0.001)
+  within InSDN      XGBoost 0.978 (0.001) 0.999 (0.000)  0.963 (0.001) 0.984 (0.001) 0.020 (0.001)
