@@ -3,6 +3,8 @@
 Group 7 project for the Security of Software-Defined Networking course (University of Luxembourg, CYBERUS).
 We measure how much ML-based SDN intrusion detectors lose when a model trained on one public dataset is tested on another.
 
+Demo video: https://youtu.be/kJs7zy2x8Pc
+
 ## Datasets (not included, download them yourself)
 - InSDN (Elsayed et al., 2020): http://aseados.ucd.ie/datasets/SDN/ (CSV files: Normal_data.csv, OVS.csv, metasploitable-2.csv)
 - DDoS attack SDN Dataset (Ahuja et al., 2020): https://data.mendeley.com/datasets/jxpfjc64kr/1 (dataset_sdn.csv)
